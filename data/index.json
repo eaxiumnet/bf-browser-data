@@ -1,0 +1,30 @@
+{
+ "base": "https://eaxiumnet.github.io/bf-browser-data/data/",
+ "partSize": 1048576,
+ "files": {
+  "blob.bin": {
+   "size": 1500000,
+   "sha256": "dc2c1d2700701e1c5b8a5a4d433b30b3171d578bb29b51d4576250de37652157",
+   "parts": [
+    "blob.bin.part-000",
+    "blob.bin.part-001"
+   ]
+  },
+  "bundle.btl": {
+   "size": 3145728,
+   "sha256": "37aa9f28fa413f3b6c31ffa37ebd559111e7f9d3d4b314ff365138476f6f0ed3",
+   "parts": [
+    "bundle.btl.part-000",
+    "bundle.btl.part-001",
+    "bundle.btl.part-002"
+   ]
+  },
+  "manifest.json": {
+   "size": 30,
+   "sha256": "4e189106b72986eb7fb3e0c5d40567eae62aaaff3d964ca4fee86ed5d21c9a50",
+   "parts": [
+    "manifest.json"
+   ]
+  }
+ }
+}
